@@ -1,0 +1,81 @@
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.div-3-1{
+  border: 5px solid black;
+  height: 50px;
+  width: 70px;
+  border-left: none ;
+}
+
+.div-3-2{
+  border: 5px solid black;
+  height: 50px;
+  width: 70px;
+  border-left: none ;
+}
+
+.div-4-1{
+  border: 5px solid black;
+  height: 50px;
+  width: 70px;
+  border-top: none ;
+}
+.div-4-2{
+  border: 5px solid black;
+  height: 50px;
+  width: 70px;
+  border-bottom: none ;
+  border-left: none ;
+  border-top: none ;
+  
+}
+
+.div-5-1{
+  border: 5px solid black;
+  height: 50px;
+  width: 70px;
+  border-right: none;
+}
+.div-5-2{
+  border: 5px solid black;
+  height: 50px;
+  width: 70px;
+  border-left: none ;
+}
+
+.div-6-1{
+  border: 5px solid black;
+  height: 50px;
+  width: 70px;
+  border-right: none;
+  border-bottom: none;
+
+}
+.div-6-2{
+  border: 5px solid black;
+  height: 50px;
+  width: 70px;
+}
+
+.div-7-1{
+  border: 5px solid black;
+  height: 50px;
+  width: 70px;
+  border-left: none;
+  border-bottom: none;
+
+}
+.div-7-2{
+  border: 5px solid black;
+  height: 50px;
+  width: 70px;
+  border-bottom: none;
+  border-left: none;
+  border-top: none;
+
+}
